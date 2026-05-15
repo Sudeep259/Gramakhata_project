@@ -96,7 +96,8 @@ MIT License
 
 ## 👨‍💻 Author
 
-Developed by Arshid Ahmad Malik
+Developed by Sudeep kumar s m
+
 
 ---
 
